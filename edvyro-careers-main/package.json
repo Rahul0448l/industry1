@@ -1,0 +1,23 @@
+{
+  "name": "edvyro-careers-internship-board",
+  "version": "1.0.0",
+  "description": "Responsive Internship Board for EdVyro Careers built with vanilla HTML/CSS/JS and a zero-dependency Node.js HTTP server.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/server.test.js"
+  },
+  "keywords": [
+    "internship-board",
+    "vanilla-javascript",
+    "node-http",
+    "accessibility",
+    "wcag",
+    "responsive"
+  ],
+  "author": "EdVyro Careers Engineering Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
